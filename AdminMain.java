@@ -6,7 +6,7 @@ public class AdminMain implements AdminServices{
 
 	private static Scanner sc = new Scanner(System.in);
 
-	private final static String userName="avanti85";
+	private final static String userName="sanketT22";
 	private final static String passWord="1234";
 
 	public String acceptDetails() {
@@ -50,3 +50,4 @@ public class AdminMain implements AdminServices{
 
 	}
 }
+
